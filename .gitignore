@@ -1,0 +1,25 @@
+# Ignora archivos temporales de editores
+*~
+
+# Ignora todos los archivos de texto
+*.txt
+
+# Ignora los archivos relacionados a API keys
+.env
+
+# Ignora archivos de configuración SASS
+.sass-cache
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuraciones del editor
+.vscode/
+.idea/
+*.log
+
+# Dependencias
+node_modules/
+dist/
+build/
