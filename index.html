@@ -1,25 +1,27 @@
 <!DOCTYPE html>
-<html lang="es-MX">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adivina Cual</title>
-    <link rel="stylesheet" href="style.css">
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <title>Number guessing game</title>
+    <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
-</head>
-<body>
-    <h1>Adivina Cual</h1>
-    <p>El siguiente es un juego de adivinanzas tendras 10 oportunidades para elegir un número del 1 al 100 y si aciertas ¡ganas!</p>
-    <div>
-        <label for="">Número:</label>
-        <input type="text" name="inputSuponer" id="">
-        <input type="button" value="Enviar número">
+  </head>
+
+  <body>
+    <h1>Juego Adivina el número</h1>
+
+    <p>Hemos seleccionado un número al azar entre 1 y 100. Intenta adivinarlo en 10 intentos o menos. Te diremos si tu respuesta fue demasiado alta o demasiado baja.</p>
+
+    <div class="form">
+      <label for="guessField">Realiza un intento: </label>
+      <input type="number" min="1" max="100" required id="guessField" class="guessField">
+      <input type="submit" value="Enviar" class="guessSubmit">
     </div>
-    <div>
-        <p id="ingresados"></p>
-        <p id="indicador-res"></p>
-        <p id="pista"></p>
+
+    <div class="resultParas">
+      <p class="guesses"></p>
+      <p class="lastResult"></p>
+      <p class="lowOrHi"></p>
     </div>
-    
-</body>
+  </body>
 </html>

@@ -1,0 +1,31 @@
+:root{
+    color-scheme: light dark;
+    color: light-dark(#222, #ddd);
+    background-color: light-dark(#f9f9f9, #121212);
+}
+
+ html {
+        font-family: sans-serif;
+      }
+
+      body {
+        width: 50%;
+        max-width: 800px;
+        min-width: 480px;
+        margin: 0 auto;
+      }
+      
+      .form input[type="number"] {
+        width: 200px;
+      }
+
+      .lastResult {
+        color: white;
+        padding: 3px;
+      }
+      
+      .guessField:focus {
+        outline: 2px solid #6060e0;
+        border-radius: 2px;
+
+      }
